@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buyer's Portal</title>
+    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body onload="initBuyerPortal()">
+    <div class="container">
+        <section>
+            <div class="notificationBanner">
+
+                <div class="notificationMessage">
+                    <div><button class="notifyBtn" onclick="toggleNotification()">🔔 <span id="count">0</span></button></div>
+                    <div id="notifyList"></div>
+
+                </div>
+                
+
+            </div>
+            
+        </section>
+        <br>
+        <h1 class="buyer-title">Buyer's Portal <i style="color: rgb(49, 163, 49); text-shadow: 0 0 30px rgb(103, 238, 99);">🛒</i><strong id="buyer-display"></strong></h1>
+        
+        
+        <section class="auctionProduct-details" id="auctionProduct-details">
+            <section class="search-bar">
+            <div class="navbar">
+                <div class="search-tab">
+                    <input type="text" id="searchValue" placeholder="Search product..." onkeyup="searchProduct()">
+                    <i style="margin-top: 22px; cursor: pointer;" class="fas fa-search"></i>
+                </div>
+            </div>
+        </section>
+            <div class="product-header" id="product-header">
+
+            </div>
+        </section>
+        <section class="purchased-items">
+            <div class="purchase-card">
+                    <div class="purchase-header1">
+                        <div class="purchase-info">
+                            <div class="purchase-label1">PURCHASED ITEMS</div><br>
+                            <hr>
+                            <div class="purchase-value1" id="purchasedProducts"></div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <section class="product-contents">
+            <div class="heading">
+                <h1>AUCTION PRODUCTS 🛎️</h1>
+                <hr>
+            </div>
+            <div class="no-Auction" id="no-auction">
+                <h3 style="text-align: center;color: brown; font-size: 0.7rem;">No More Auctions Available⚠️</h3>
+                <h2 style="text-align: center;  font-size: 1.5rem;">Auction starts At 10 AM</h3>
+            </div>
+            <div class="products-container" id="auctionsProducts">
+                <!-- <div class="product-info">
+                        <div class="users">Name : santha</div>
+                        <div class="users">Name : santha</div>
+                        <div class="users">Name : santha</div>
+                        <div class="users">Name : santha</div>
+                        <div class="users">Name : santha</div>
+                        <div class="actions">
+                            <button class="act-btn" id="btn1">Approve</button>
+                            <button class="act-btn" id="btn2">Reject</button>
+                        </div>
+                    </div> -->
+            </div>
+            <button id="loadMoreBtn" onclick="loadAuctionProducts()">
+                See More
+            </button>
+        </section>
+    </div>
+
+    <script src="/assets/script.js"></script>
+</body>
+
+
+</html>

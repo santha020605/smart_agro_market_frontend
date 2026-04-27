@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/assets/style.css">
+    <title>Farmer's Portal</title>
+</head>
+
+<body onload="initFarmerPortal()">
+    <div class="container">
+        <section>
+            <div class="notificationBanner">
+
+                <div class="notificationMessage">
+                    <div><button class="notifyBtn" onclick="toggleNotification()">🔔 <span id="count">0</span></button></div>
+                    <div id="notifyList"></div>
+
+                </div>
+                
+
+            </div>
+            
+        </section>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h5 class="hero-title">Welcome<strong style="font-size: 4rem;" id="farmerdisplayName"></strong></h5>
+            </div>
+
+            <div class="product-details">
+                <div class="applied-products">
+                    <div id="activeBox" class="box">
+                        <h1 class="active-title">Add Product</h1>
+                        <form onsubmit="addProduct(event)">
+                        <ul id="activeList" style="margin: 20px;">
+                            <label style="margin-right: 60px; font-size: 1.2rem;">
+                                <input type="radio" name="category" value="Vegetable" required> Vegetable
+                            </label>
+                            <label style="color: yellow; font-size: 1.2rem;">
+                                <input type="radio" name="category" value="Fruit" required> Fruit
+                            </label>
+                            <input type="text" placeholder="Product Name" id="productName" required style="text-align: center;">
+                            <input type="number" placeholder="Quantity"  min="10" max="200" id="quantity" required style="text-align: center;">
+                            <input type="number" placeholder="Base Price" id="basePrice" required style="text-align: center;">
+                            <li><button type="submit">ADD</button></li>
+                        </ul>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <br>
+        <br>
+        <section class="farmerProducts-details" id="farmerProducts-details">
+            <div class="heading">
+                <h1>PRODUCTS DASHBOARD 📊</h1>
+            </div>
+    
+            <div class="farmerProducts-header" id="farmerProducts-header">
+
+            </div>
+        </section>
+        <section class="product-contents">
+            <div class="heading">
+                <h1>PRODUCTS SALES STATUS 🔖</h1>
+            </div>
+            <div class="products-container" id="productsTable">
+                    <!-- <div class="product-info">
+                        <div class="users">Name : santha</div>
+                        <div class="users">Name : santha</div>
+                        <div class="users">Name : santha</div>
+                        <div class="users">Name : santha</div>
+                        <div class="users">Name : santha</div>
+                        <div class="actions">
+                            <button class="act-btn" id="btn1">Approve</button>
+                            <button class="act-btn" id="btn2">Reject</button>
+                        </div>
+                    </div> -->
+            </div>
+        </section>
+        <section class="product-contents2">
+            <div class="heading">
+                <h1>PRODUCTS REQUESTS </h1>
+            </div>
+            <div class="products-container2" id="productsRequests">
+                    <!-- <div class="product-info">
+                        <div class="users">Name : santha</div>
+                        <div class="users">Name : santha</div>
+                        <div class="users">Name : santha</div>
+                        <div class="users">Name : santha</div>
+                        <div class="users">Name : santha</div>
+                        <div class="actions">
+                            <button class="act-btn" id="btn1">Approve</button>
+                            <button class="act-btn" id="btn2">Reject</button>
+                        </div>
+                    </div> -->
+            </div>
+        </section>
+        <!-- <section class="loan-details">
+            <div class="loan-header">
+                <div class="header1">
+                    <h1>Loan Id</h1>
+                </div>
+                <div class="loan1 loan-content"></div>
+                <h2 id="loanId"></h2>
+            </div>
+            <div class="loan-header">
+                <div class="header1">
+                    <h1>Loan Type</h1>
+                </div>
+                <div class="loan1 loan-content"></div>
+                <h2 id="loanType"></h2>
+            </div>
+            <div class="loan-header">
+                <div class="header1">
+                    <h1>Loan Amount</h1>
+                </div>
+                <div class="loan1 loan-content"></div>
+                <h2 id="loanAmount"></h2>
+            </div>
+            <div class="loan-header">
+                <div class="header1">
+                    <h1>Interest</h1>
+                </div>
+                <div class="loan1 loan-content"></div>
+                <h2 id="interest"></h2>
+            </div>
+            <div class="loan-header">
+                <div class="header1">
+                    <h1>Total Amount</h1>
+                </div>
+                <div class="loan1 loan-content"></div>
+                <h2 id="totalAmount"></h2>
+            </div>
+            <div class="loan-header">
+                <div class="header1">
+                    <h1>Loan Tenure</h1>
+                </div>
+                <div class="loan1 loan-content"></div>
+                <h2 id="tenure"></h2>
+            </div>
+            <div class="loan-header">
+                <div class="header1">
+                    <h1>Monthly EMI</h1>
+                </div>
+                <div class="loan1 loan-content"></div>
+                <h2 id="emiAmount"></h2>
+            </div>
+            <div class="loan-header">
+                <div class="header1">
+                    <h1>Total Paid</h1>
+                </div>
+                <div class="loan1 loan-content"></div>
+                <h2 id="paid"></h2>
+            </div>
+            <div class="loan-header">
+                <div class="header1">
+                    <h1>Remaining Due</h1>
+                </div>
+                <div class="loan1 loan-content"></div>
+                <h2 id="remaining"></h2>
+            </div>
+
+        </section> -->
+    </div>
+    <script src="/assets/script.js"></script>
+
+</body>
+
+</html>
